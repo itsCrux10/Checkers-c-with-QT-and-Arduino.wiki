@@ -1,1 +1,1 @@
-En progreso
+EL proyecto esta dividido en tres secciones, una de la interfaz gráfica, otra del backtracking y la última del arduino. Por tanto existen clases siguiendo estas separaciones. Sin embargo, todas estas secciones interactuan como lo podemos ver en el diagrama de clases a continuación
